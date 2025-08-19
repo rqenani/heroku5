@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Databaza e Klientëve - Qenani</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    thead .filters input{
+      width:100%; padding:6px 8px; border-radius:8px; border:1px solid #233a75;
+      background:#0c1530; color:#fff; outline:none; font-size:12px;
+    }
+    th.sortable{ cursor:pointer; user-select:none; }
+    th.sortable .arrow{ opacity:.6; margin-left:6px; font-size:11px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Databaza e Klientëve</h1>
+    <div class="actions">
+      <input id="search" placeholder="Kërko shpejt (çdo fushë)..." oninput="quickSearch()">
+      <button onclick="openForm()">+ Shto Klient</button>
+      <button onclick="exportCSV()">Shkarko CSV</button>
+      <label class="upload-btn">
+        Importo CSV
+        <input type="file" id="csvfile" accept=".csv" onchange="importCSV()">
+      </label>
+      <label class="upload-btn">
+        Importo Excel
+        <input type="file" id="xlsxfile" accept=".xlsx" onchange="importExcel()">
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <table id="clients">
+      <thead>
+        <tr>
+          <th class="sortable" data-col="rownum"># <span class="arrow">▲</span></th>
+          <th class="sortable" data-col="name">Emri subjektit <span class="arrow"></span></th>
+          <th class="sortable" data-col="nipt">NIPT/NUIS <span class="arrow"></span></th>
+          <th class="sortable" data-col="address">Adresa <span class="arrow"></span></th>
+          <th class="sortable" data-col="client_type">Forma ligjore <span class="arrow"></span></th>
+          <th class="sortable" data-col="admin_display">Administrator (afati) <span class="arrow"></span></th>
+          <th class="sortable" data-col="partners_display">Ortakët <span class="arrow"></span></th>
+          <th>Veprime</th>
+        </tr>
+        <tr class="filters">
+          <th></th>
+          <th><input id="f_name" placeholder="Filtro emrin..."></th>
+          <th><input id="f_nipt" placeholder="Filtro NIPT..."></th>
+          <th><input id="f_address" placeholder="Filtro adresën..."></th>
+          <th><input id="f_type" placeholder="Filtro formën..."></th>
+          <th><input id="f_admin" placeholder="Filtro administratorin..."></th>
+          <th><input id="f_partners" placeholder="Filtro ortakët..."></th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <dialog id="formDialog">
+    <form id="clientForm" method="dialog" onsubmit="return saveClient(event)">
+      <h3 id="formTitle">Shto Klient</h3>
+      <input type="hidden" id="client_id">
+      <label>Emri/Emërtimi
+        <input id="name" required>
+      </label>
+      <label>NIPT/NUIS
+        <input id="nipt">
+      </label>
+      <label>Adresë
+        <input id="address">
+      </label>
+      <label>Forma ligjore
+        <input id="client_type">
+      </label>
+      <label>Status
+        <input id="status">
+      </label>
+      <label>Shënime
+        <textarea id="notes" rows="3"></textarea>
+      </label>
+
+      <details open>
+        <summary><b>Ortakët (Partnerët)</b></summary>
+        <div id="partnersList"></div>
+        <button type="button" onclick="addPartnerRow()">+ Shto ortak</button>
+      </details>
+
+      <details open>
+        <summary><b>Administratorët (me afat)</b></summary>
+        <div id="adminsList"></div>
+        <button type="button" onclick="addAdminRow()">+ Shto administrator</button>
+      </details>
+
+      <menu>
+        <button type="button" onclick="closeForm()">Mbyll</button>
+        <button type="button" id="btnSaveClient">Ruaj klientin</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

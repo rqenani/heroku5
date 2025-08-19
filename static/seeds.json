@@ -1,0 +1,362 @@
+[
+  {
+    "rownum": "1",
+    "name": "AGIMI PRESS POINT",
+    "nipt": "L22726202M",
+    "address": "Elbasan, Lagjja Qemal Stafa, Rr. Rinia, ZK 8522, pas. 11/14+1-2, kod unik 8522006123",
+    "client_type": "SHPK",
+    "admin_display": "Rahmi Selamaj (16/03/2021–16/03/2026)",
+    "partners_display": "Rahmi Selamaj 49.00%; Andi Bezati 51.00%"
+  },
+  {
+    "rownum": "2",
+    "name": "ULUSAL",
+    "nipt": "M33508203U",
+    "address": "(adresë e deklaruar: automjeti VW Caddy Maxi, AB787OC, VIN WV12ZZ2K29X086233)",
+    "client_type": "SHPK",
+    "admin_display": "Mehtap Demircin (25/10/2023–24/10/2028)",
+    "partners_display": "Mehtap Demircin 100.00%"
+  },
+  {
+    "rownum": "3",
+    "name": "LOLJA - B",
+    "nipt": "L53231219V",
+    "address": "Elbasan, Lagjja Emin Matraxhiu, Rr. Kozma Naska, pall. 53/1, hyrja 21",
+    "client_type": "SHPK",
+    "admin_display": "Blerim Lolja (23/03/2021–22/03/2026)",
+    "partners_display": "Blerim Lolja 100.00%"
+  },
+  {
+    "rownum": "4",
+    "name": "KEVGER",
+    "nipt": "L06410401C",
+    "address": "Bulqizë, Lagjja Minatori, Rr. e Pazarit, pas. 2148/3, ZK 8612",
+    "client_type": "SHPK",
+    "admin_display": "Veap Halili (07/08/2023–06/08/2028)",
+    "partners_display": "Ilirjan Jangulli 100.00%"
+  },
+  {
+    "rownum": "5",
+    "name": "KAVEX – ELBASAN TOBACCO CO SA",
+    "nipt": "J62903373O",
+    "address": "Elbasan, Lagjja Shënkoll",
+    "client_type": "SHA",
+    "admin_display": "Christina Synodi (03/03/2025–03/03/2028)",
+    "partners_display": "Marketing & Distribution 29.38%; Nicos Gleoudis Kavex S.A 70.62%"
+  },
+  {
+    "rownum": "6",
+    "name": "ISAKU",
+    "nipt": "J96829402J",
+    "address": "Bulqizë, Lagjja Minatori, Sheshi Sheh Fejza, pas. 2/389, ZK 8612",
+    "client_type": "SHPK",
+    "admin_display": "Maksim Jangulli (05/07/2025–04/07/2030)",
+    "partners_display": "KEVGER (ortak i vetëm)"
+  },
+  {
+    "rownum": "7",
+    "name": "INFINERT+",
+    "nipt": "M38724101C",
+    "address": "Peqin, Lagjja Nr.1, Rr. Nacionale, pas. 58/23",
+    "client_type": "SHPK",
+    "admin_display": "Arlind Hasa (06/05/2025–05/05/2030)",
+    "partners_display": "Skënder Hasa 100.00%"
+  },
+  {
+    "rownum": "8",
+    "name": "AGIMI-UNION",
+    "nipt": "K82802203A",
+    "address": "Elbasan, Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, Pall. 38",
+    "client_type": "SHPK",
+    "admin_display": "Andi Bezati (11/01/2016–17/12/2025)",
+    "partners_display": "Andi Bezati 100.00%"
+  },
+  {
+    "rownum": "9",
+    "name": "IMPERIAL IH",
+    "nipt": "M52614205A",
+    "address": "Elbasan, Lagjja “Dyli Haxhire”, Ura Zaranika, Hotel Imperial, ZK 8523 (nr. pasurie 391/3 & 391/2-ND)",
+    "client_type": "SHPK",
+    "admin_display": "Brian Hoxha (13/02/2025–13/02/2030)",
+    "partners_display": "Brikena Hoxha 75.00%; Brian Hoxha 25.00%"
+  },
+  {
+    "rownum": "10",
+    "name": "ILIR MUSTAFARAJ",
+    "nipt": "K72729219C",
+    "address": "Elbasan, L. “Dyli Haxhire”",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "— (Status: Aktiv)"
+  },
+  {
+    "rownum": "11",
+    "name": "ILIR HOXHA",
+    "nipt": "K32617219E",
+    "address": "Elbasan, L. “29 Nëntori”, Ura Zaranika (ka edhe adresë dytësore: Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, kati 1)",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "12",
+    "name": "GRUPI TRANS",
+    "nipt": "L66518401F",
+    "address": "Bulqizë, Lagjja Minatori, Rr. Sami Frashëri, obj. nr. pasurie 1/347-N1, ZK 8612",
+    "client_type": "SHPK",
+    "admin_display": "Izet Hysa (11/03/2024–10/03/2027)",
+    "partners_display": "Izet Hysa 100.00%"
+  },
+  {
+    "rownum": "13",
+    "name": "Eldi Beshiri",
+    "nipt": "L52529202B",
+    "address": "Tiranë, Rr. “Eduard Mano”, ZK 3292, nr. pasurie 153/126-N7, Selitë",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "— (Status: Aktiv)"
+  },
+  {
+    "rownum": "14",
+    "name": "DEVIDON",
+    "nipt": "L12608207E",
+    "address": "Elbasan, Lagjja Skënderbej, Rr. Dyli Haxhire, godinë 2-katëshe, nr. pasurie 127/1/15, ZK 8526",
+    "client_type": "SHPK",
+    "admin_display": "Qerim Dervishi (07/05/2024–06/05/2027)",
+    "partners_display": "Qerim Dervishi 100.00%"
+  },
+  {
+    "rownum": "15",
+    "name": "BAÇI – EL 2003 SH.P.K",
+    "nipt": "K42724211C",
+    "address": "Elbasan, Bradashesh, Fsh. Katundi i Ri (Komuna Bradashesh)",
+    "client_type": "SHPK",
+    "admin_display": "Nazmi Baku (17/03/2021–16/03/2026)",
+    "partners_display": "Nazmi Baku 100.00%"
+  },
+  {
+    "rownum": "16",
+    "name": "Marin Beluli",
+    "nipt": "M12912204K",
+    "address": "Elbasan, Lagjja Çlirimi, Rr. Fehmi Kotherja, “Karoli bloc”",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "27/05/2025); — (Status: Pezulluar"
+  },
+  {
+    "rownum": "17",
+    "name": "ALBMINE & CHROME",
+    "nipt": "L52228034M",
+    "address": "Bulqizë, Lagjja Minatori, Sheshi Sheh Fejza, nr. pasurie 2/389, ZK 8612",
+    "client_type": "SHPK",
+    "admin_display": "administrator lokal me kufizime); Veap Halili (12/02/2024–12/02/2026; Maksim Jangulli (11/10/2022–11/10/2027)",
+    "partners_display": "Maksim Jangulli 100.00%"
+  },
+  {
+    "rownum": "18",
+    "name": "Emri subjektit",
+    "nipt": "NIPT/NUIS",
+    "address": "Adresa (zyra qendrore)",
+    "client_type": "Forma ligjore",
+    "admin_display": "Administratori (afati)",
+    "partners_display": "Ortakët"
+  },
+  {
+    "rownum": "19",
+    "name": "STAFA – UNION",
+    "nipt": "K82801210B",
+    "address": "— (ekstrakti i thjeshtë nuk shfaq adresën; nëse do, e nxjerr nga historiku i plotë)",
+    "client_type": "SHPK",
+    "admin_display": "Miranda Stafa (20/07/2020–19/07/2025)",
+    "partners_display": "Fisnik Stafa 24.50%; Andi Bezati 75.50%"
+  },
+  {
+    "rownum": "20",
+    "name": "NIKOLA KOPERNIKU",
+    "nipt": "K63315201L",
+    "address": "Rruga “11 Nëntori”, Lagjja “Qemal Stafa”, Elbasan",
+    "client_type": "SHPK",
+    "admin_display": "Teuta Radoniqi (13/08/2021–13/08/2026)",
+    "partners_display": "Natasha Poroçani 50.00%; Teuta Radoniqi 50.00%"
+  },
+  {
+    "rownum": "21",
+    "name": "Xhevahir Ruçi",
+    "nipt": "M52516204A",
+    "address": "(vend aktiviteti i lidhur me automjetin DACIA SANDERO, Elbasan)",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "22",
+    "name": "GURA SH.P.K",
+    "nipt": "M48103601C",
+    "address": "Librazhd, Lagjja nr.1, Rr. Nacionale, ZK 2446, pasuria 8/407",
+    "client_type": "SHPK",
+    "admin_display": "Rrahim Gura (24/06/2024–24/06/2029)",
+    "partners_display": "Rrahim Gura 100.00%"
+  },
+  {
+    "rownum": "23",
+    "name": "Luxhin Tirana",
+    "nipt": "M23421203M",
+    "address": "Lagjja “Luigj Gurakuqi”, Rr. 11 Nëntori, nd. 40, Kati I, nr.2",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "24",
+    "name": "HAXHI TIRANA",
+    "nipt": "K62710204U",
+    "address": "Lagjja Luigj Gurakuqi, Elbasan",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "25",
+    "name": "Rubin Qenani",
+    "nipt": "M02516201Q",
+    "address": "Lagjja 28 Nëntori, nd. 109/1, ZK 8523, pasuria 8/371-n.8",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "26",
+    "name": "PRESS POINT ELBASAN (PPE) sh.p.k.",
+    "nipt": "K93615201A",
+    "address": "Lagjja Luigj Gurakuqi, Rr. 11 Nëntori, Pall. 38, Elbasan",
+    "client_type": "SHPK",
+    "admin_display": "Marinela Arapi (04/04/2022–04/04/2027)",
+    "partners_display": "Bashkia Elbasan 15.00%; AGIMI PRESS POINT 85.00%"
+  },
+  {
+    "rownum": "27",
+    "name": "Endrit Çili",
+    "nipt": "M23316201O",
+    "address": "Lagjja Çlirimi, Pall. 424/7, Kati 1, ZK 8522, pasuria 8/232-N4",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "28",
+    "name": "Sidorela Samurri",
+    "nipt": "M52617202O",
+    "address": "Lagjja 5 Maj, Pall. 749, Kati 1, pasuria 26/198 N.6, ZK 8525",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "29",
+    "name": "Pinsitalia sh.p.k.",
+    "nipt": "M52531203U",
+    "address": "Lagjja Luigj Gurakuqi, pasuria 7/27-N.23, ZK 8521",
+    "client_type": "SHPK",
+    "admin_display": "Festim Bahiti (15/04/2025–14/04/2030)",
+    "partners_display": "Andi Bezati 49.00%; Migena Stafa 51.00%"
+  },
+  {
+    "rownum": "30",
+    "name": "Jonida Mustafaraj",
+    "nipt": "L72713201N",
+    "address": "Lagjja 5 Maj, Rr. 28 Nëntori, ZK 8525, pasuria 23/118-N-30, kati 3",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "31",
+    "name": "Agron Kurti",
+    "nipt": "L83526202O",
+    "address": "Lagjja Aqif Pasha, ish magazinat e naftës",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "32",
+    "name": "Gazmir Velencia",
+    "nipt": "M42914201A",
+    "address": "Elbasan, “Skampini”, kati përdhe",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "33",
+    "name": "“Mountain Travel.al” sh.p.k.",
+    "nipt": "M22729201U",
+    "address": "Lagjja Luigj Gurakuqi, Rr. 11 Nëntori, pall. 38, kati 1",
+    "client_type": "SHPK",
+    "admin_display": "Viserjon Gogu (03/12/2024–02/12/2027)",
+    "partners_display": "Andi Bezati 100.00%"
+  },
+  {
+    "rownum": "34",
+    "name": "Elinor Bajraktari",
+    "nipt": "M42126005J",
+    "address": "Lagjja 5 Maj, Rr. 28 Nëntori",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "35",
+    "name": "Flavio Poroçani",
+    "nipt": "M22011011T",
+    "address": "Lagjja Visarion Xhuvani, Rr. Jeronim de Rada",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "36",
+    "name": "Blerta Gjevori",
+    "nipt": "L72707206A",
+    "address": "Lagjja 5 Maj, Rr. Abdullah Rashkuli, ZK 8525",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "37",
+    "name": "Ervin Samurri",
+    "nipt": "M53204206R",
+    "address": "Lagjja 5 Maj, pasaj nr.6, Kati 1",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "38",
+    "name": "“OSS Service International” sh.p.k.",
+    "nipt": "M53004204S",
+    "address": "Lagjja 28 Nëntori, nd. 109/1, ZK 8523, pasuria 8/371-n.8",
+    "client_type": "SHPK",
+    "admin_display": "Demir Jahja (26/05/2025–25/05/2030)",
+    "partners_display": "Alberto Poma 50.00%; Demir Jahja 50.00%"
+  },
+  {
+    "rownum": "39",
+    "name": "Arzen Ruçi",
+    "nipt": "M52703203B",
+    "address": "Elbasan, Elbasan",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  },
+  {
+    "rownum": "40",
+    "name": "Rrahim Gura",
+    "nipt": "M53023201U",
+    "address": "Lagjja nr.1, Rr. Nacionale, ZK 2446, pasuria 8/407",
+    "client_type": "Person Fizik",
+    "admin_display": "—",
+    "partners_display": "—"
+  }
+]
